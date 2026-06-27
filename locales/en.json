@@ -1,0 +1,10 @@
+{
+    "k9_title": "K9",
+    "no_permission": "You don't have permission to do this!",
+    "no_ped": "You don't have the required ped model.",
+    "player_missing": "Player no longer exists.",
+    "too_far": "The player is too far away.",
+    "found_items": "You found: %s",
+    "found_none": "You didn't find anything suspicious.",
+    "no_players_nearby": "There are no players nearby to search."
+}

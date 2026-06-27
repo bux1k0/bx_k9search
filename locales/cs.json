@@ -1,0 +1,12 @@
+{
+    "k9_title": "K9",
+    "no_permission": "Na tuto akci nemáš oprávnění!",
+    "no_ped": "Nemáš požadovaného peda.",
+    "player_missing": "Hráč neexistuje.",
+    "too_far": "Hráč je příliš daleko.",
+    "found_items": "Našel jsi: %s",
+    "found_none": "Nenašel jsi nic podezřelého.",
+    "no_players_nearby": "V dosahu nejsou žádní hráči k prohlídce.",
+    "menu_title": "Vyber hráče",
+    "keybind_description": "Prohledaní hráče (K9)"
+}
