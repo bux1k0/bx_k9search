@@ -1,6 +1,3 @@
-shared_script '@XeroShield/init.lua'
-
-
 -- [[ Resource Info ]]
 
 fx_version 'cerulean'
